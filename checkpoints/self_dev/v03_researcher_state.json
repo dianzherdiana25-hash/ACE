@@ -1,6 +1,6 @@
 {
   "schema_version": "3.0",
-  "completed_cycles": 160,
+  "completed_cycles": 161,
   "history": [
     {
       "cycle": 1,
@@ -2771,6 +2771,27 @@
       "pr_number": null,
       "pr_url": null,
       "timestamp": "2026-12-24T09:41:53Z"
+    },
+    {
+      "cycle": 161,
+      "problem_id": "prob_rep_saturation_161",
+      "hypothesis_id": "hyp_expand_dispatch_161",
+      "patch_sha": "736ef2a9dabf473dab3cb3624d8a6292e3b40511883acc4e59fa234723107a5d",
+      "decision": "INCONCLUSIVE",
+      "rejection_reason": "STAGED_ONLY_NOT_EXECUTED: UNSUPPORTED_OR_INCOMPLETE_CANDIDATE; public synthetic scores are not independent evidence, and candidate is not wired into active ACE behavior.",
+      "diagnostic_metrics": {
+        "candidate_python_executed": 0.0,
+        "independent_confirmation": 0.0,
+        "connected_to_active_algorithm": 0.0
+      },
+      "scientific_status": "NOT_ASSESSED",
+      "candidate_connected_to_runtime": false,
+      "receipt_signature": "8a8d4c52c81ba20ad51484116d81b22c02e53af12f01e2ae9619a9765ddb8487",
+      "pr_created": false,
+      "commit_sha": "",
+      "pr_number": null,
+      "pr_url": null,
+      "timestamp": "2026-12-25T09:43:50Z"
     }
   ],
   "tested_patches": {
@@ -3733,6 +3754,12 @@
       "decision": "INCONCLUSIVE",
       "hypothesis_id": "hyp_expand_dispatch_160",
       "timestamp": "2026-12-24T09:41:53Z"
+    },
+    "736ef2a9dabf473dab3cb3624d8a6292e3b40511883acc4e59fa234723107a5d": {
+      "cycle": 161,
+      "decision": "INCONCLUSIVE",
+      "hypothesis_id": "hyp_expand_dispatch_161",
+      "timestamp": "2026-12-25T09:43:50Z"
     }
   },
   "active_problems": [],
